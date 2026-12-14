@@ -2,7 +2,7 @@
 
 ## Term 1 Projects
 
-### OOP TETRIS
+### Project 1: OOP TETRIS
 
 ![Tetris2027](https://github.com/T333331/GameDev3A/blob/main/images/Tetris01.png?raw=true)
 
@@ -39,3 +39,9 @@ Asset credits:
 
 ## Next Development Task
 [Build a boss fight for the end of the game.]
+
+### Project 2: Point and click
+
+### Project 3: Simon Says
+
+### Project 4: Forest of Beasts
