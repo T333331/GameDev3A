@@ -4,6 +4,11 @@
 
 [Tetris](https://github.com/T333331/GameDev3A/tree/main/src/TETRIS)
 
+[Point and click](https://github.com/T333331/GameDev3A/tree/main/src/PointandClick)
+
+[Simon Says](https://github.com/T333331/GameDev3A/blob/main/src/Simonsays.pde)
+
+[Forest of Beats](https://github.com/T333331/GameDev3A/blob/main/src/ForestofBeasts.rar)
 
 
 
