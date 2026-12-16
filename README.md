@@ -44,6 +44,8 @@ Asset credits:
 [Build a boss fight for the end of the game.]
 
 ### Project 2: Point and click
+<img src="https://github.com/T333331/GameDev3A/blob/main/images/Screenshot%20(346).png?raw=true" width="500" height="400">
+
 
 ### Project 3: Simon Says
 
