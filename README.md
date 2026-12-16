@@ -43,15 +43,15 @@ Asset credits:
 ## Next Development Task
 [Build a boss fight for the end of the game.]
 
-### Project 2: Point and click
+### Project 2: Forest of Beasts
 <img src="https://github.com/T333331/GameDev3A/blob/main/images/Screenshot%20(346).png?raw=true" width="500" height="400">
 
 
 ### Project 3: Simon Says
 
+<img src="https://github.com/T333331/GameDev3A/blob/main/images/Screenshot%20(348).png?raw=true" width="500" height="400">
 
-
-### Project 4: Forest of Beasts
+### Project 4: Point and Click
 <img src="https://github.com/T333331/GameDev3A/blob/main/images/Screenshot%20(347).png?raw=true" width="400" height="400">
 
 
