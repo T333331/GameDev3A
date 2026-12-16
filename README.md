@@ -2,12 +2,15 @@
 
 ## Term 1 Projects
 
+[Tetris](https://github.com/T333331/GameDev3A/tree/main/src/TETRIS)
+
+
+
+
 ### Project 1: OOP TETRIS
 
-![Tetris2027](https://github.com/T333331/GameDev3A/blob/main/images/Tetris01.png?raw=true)
 
-[Link to Source Code](https://github.com/T333331/GameDev3A/tree/main/src/TETRIS)
-
+<img src="https://github.com/T333331/GameDev3A/blob/main/images/Tetris01.png?raw=true" width="200" height="3200">
 
 ## Game Overview
 [Hit the enemies with your projectiles to earn as many points as possible. Avoid getting hit by them, or you will lose health and die.]
