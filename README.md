@@ -49,4 +49,9 @@ Asset credits:
 
 ### Project 3: Simon Says
 
+
+
 ### Project 4: Forest of Beasts
+<img src="https://github.com/T333331/GameDev3A/blob/main/images/Screenshot%20(347).png?raw=true" width="400" height="400">
+
+
